@@ -5,3 +5,7 @@ docs/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# Local research cache (abstracts index & on-demand PDFs)
+cache/
+pdfs/
